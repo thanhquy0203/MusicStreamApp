@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-MusicStreamAppBackEndApplication<MusicStreamAppBackEnd>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "iuh.fit.MusicStreamAppBackEnd.MusicStreamAppBackEndApplication",
+      "projectName": "MusicStreamAppBackEnd",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
